@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run MedCore",
+            "request": "launch",
+            "mainClass": "gui.MedCoreApp",
+            "projectName": "medcore"
+        }
+    ]
+}

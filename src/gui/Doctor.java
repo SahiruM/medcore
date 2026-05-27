@@ -5,7 +5,6 @@
  */
 package gui;
 
-import com.toedter.calendar.demo.DateChooserPanel;
 import java.sql.ResultSet;
 import java.text.SimpleDateFormat;
 import java.util.Date;
