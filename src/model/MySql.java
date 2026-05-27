@@ -20,7 +20,7 @@ public class MySql {
     
     private static final String DEFAULT_URL = "jdbc:mysql://localhost:3306/medcore";
     private static final String DEFAULT_USER = "root";
-    private static final String DEFAULT_PASSWORD = "2003";
+    private static final String DEFAULT_PASSWORD = "";
     private static Connection connection;
     
     static {
